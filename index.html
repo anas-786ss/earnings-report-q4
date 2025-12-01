@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Quarterly Earnings Report - Q4</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/theme/white.min.css" id="theme">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/plugin/highlight/monokai.min.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <section>
+                <h2>FY2025 Q4 Earnings Report</h2>
+                <p>Financial Strategy & Technical Consulting</p>
+                <div style="margin-top: 2rem; font-size: 0.6em; color: #555;">
+                    <p>Prepared by:</p>
+                    <p><strong>23f3003127@ds.study.iitm.ac.in</strong></p>
+                </div>
+                
+                <aside class="notes">
+                    Good morning everyone. Welcome to the Q4 presentation. 
+                    Introduce myself and mention the new digital format of this report.
+                </aside>
+            </section>
+
+            <section data-markdown>
+                <textarea data-template>
+                    ## Executive Summary
+                    
+                    We have observed significant growth in the tech sector holdings.
+                    
+                    * **Revenue:** Up by 15% YoY
+                    * **Operating Margin:** Expanded to 22%
+                    * **Customer Retention:** Maintained at 94%
+                    
+                    > "Innovation is the specific instrument of entrepreneurship."
+                </textarea>
+                <aside class="notes">
+                    Walk through the high-level numbers here. 
+                    Emphasize the operating margin expansion as a key win for the quarter.
+                </aside>
+            </section>
+
+            <section>
+                <h3>Growth Drivers</h3>
+                <p>Key contributors to this quarter's success:</p>
+                <ul>
+                    <li class="fragment fade-in-then-semi-out">Cloud Infrastructure Adoption</li>
+                    <li class="fragment fade-in-then-semi-out">AI-Driven Risk Analysis</li>
+                    <li class="fragment fade-in-then-semi-out">Reduced Operational Overheads</li>
+                    <li class="fragment highlight-blue">Strategic FinTech Partnerships</li>
+                </ul>
+                <aside class="notes">
+                    Click through these one by one. 
+                    Pause on Strategic FinTech Partnerships as that leads into the next technical section.
+                </aside>
+            </section>
+
+            <section>
+                <h3>Algorithmic Risk Assessment</h3>
+                <p>We implemented a new Python model for volatility tracking.</p>
+                <pre><code class="language-python" data-trim data-noescape>
+import numpy as np
+import pandas as pd
+
+def calculate_volatility(price_data, window=30):
+    """
+    Calculate rolling volatility for risk adjustments.
+    """
+    log_returns = np.log(price_data / price_data.shift(1))
+    volatility = log_returns.rolling(window=window).std() * np.sqrt(252)
+    
+    return volatility
+                </code></pre>
+                <aside class="notes">
+                    Briefly explain that we are using annualized standard deviation for volatility. 
+                    This code is now live in the production environment.
+                </aside>
+            </section>
+
+            <section>
+                <h3>Projected Valuation</h3>
+                <p>Using the Black-Scholes Model for options pricing:</p>
+                
+                <div style="margin-top: 20px; font-size: 1.2em;">
+                    \[
+                    C = S_0 N(d_1) - X e^{-rT} N(d_2)
+                    \]
+                </div>
+
+                <p style="font-size: 0.7em; margin-top: 30px;">
+                    Where \( d_1 = \frac{\ln(S_0/X) + (r + \sigma^2/2)T}{\sigma \sqrt{T}} \)
+                </p>
+
+                <aside class="notes">
+                    Discuss the variables: S0 is current stock price, X is strike price.
+                    Ensure stakeholders understand the risk-free rate assumption (r).
+                </aside>
+            </section>
+
+            <section>
+                <h2>Q&A</h2>
+                <p>Thank you for your attention.</p>
+                <small>Slides available at: <br> https://[YOUR-USERNAME].github.io/[REPO-NAME]/</small>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/plugin/notes/notes.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/plugin/markdown/markdown.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/plugin/highlight/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/plugin/math/math.min.js"></script>
+
+    <script>
+        // Initialize Reveal
+        Reveal.initialize({
+            hash: true,
+            slideNumber: true,
+            plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX ]
+        });
+    </script>
+</body>
+</html>
